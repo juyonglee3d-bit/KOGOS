@@ -711,21 +711,27 @@ button { font: inherit; color: inherit; }
 }
 .project-card-cta:hover { border-color: #12283d; }
 .project-card-cta .project-body {
-  flex-direction: row;
-  align-items: center;
-  gap: clamp(20px, 4vw, 44px);
-  padding: clamp(24px, 3vw, 34px);
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(26px, 3.4vw, 44px);
 }
-.project-cta-text { flex: 1 1 340px; min-width: 0; }
+.project-cta-text { min-width: 0; }
+.project-card-cta .spec-chips { margin-top: 18px; }
+.project-card-cta .spec-chips li {
+  background: rgba(255, 255, 255, .08);
+  border-color: rgba(255, 255, 255, .2);
+  color: #dce7f3;
+}
 .project-card-cta .product-tag { color: var(--accent-soft); }
 .project-card-cta h3 { color: #fff; font-size: clamp(20px, 2vw, 26px); }
 .project-card-cta .project-desc { color: #cdd9e6; max-width: 56ch; }
 .project-actions {
   display: flex;
   flex: 0 0 auto;
-  flex-direction: column;
+  flex-wrap: wrap;
   gap: 10px;
-  margin-top: 0;
+  margin-top: 26px;
 }
 .project-actions .btn { justify-content: center; min-width: 168px; }
 .project-card-cta .btn-ghost {
@@ -984,8 +990,7 @@ body.modal-open { overflow: hidden; }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-card-cta { grid-column: auto; }
-  .project-card-cta .project-body { flex-direction: column; align-items: flex-start; }
-  .project-actions { flex-direction: row; flex-wrap: wrap; margin-top: 18px; }
+  .project-actions { margin-top: 20px; }
   .nav { gap: 2px; }
   .nav a { padding: 9px 10px; font-size: 14.5px; }
   .product-card-wide { grid-column: span 2; }
