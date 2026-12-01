@@ -84,14 +84,14 @@
   var META = {
     ko: {
       title: 'KOGOS 코고스 | 임베디드 H/W 설계 ODM · 산업용 LCD/CTP · 2026 ODM 제품',
-      desc: '코고스(KOGOS)는 임베디드 하드웨어 설계 ODM과 산업용 LCD·CTP 통합을 전문으로 합니다. i.MX6, Raspberry Pi CM3/CM4, STM32F407 기반 2026 ODM 제품 5종과 설계·인증·양산 원스톱 서비스를 제공합니다.',
+      desc: '코고스(KOGOS)는 임베디드 하드웨어 설계 ODM과 산업용 LCD·CTP 통합을 전문으로 합니다. i.MX6, Raspberry Pi CM3/CM4, STM32F407 기반 2026 ODM 제품 5종과 2026 주요 개발 프로젝트 7종, 설계·인증·양산 원스톱 서비스를 제공합니다.',
       nav: '주 메뉴',
       close: '닫기',
       menu: '메뉴'
     },
     en: {
       title: 'KOGOS | Embedded H/W Design ODM · Industrial LCD & CTP · 2026 lineup',
-      desc: 'KOGOS is an embedded hardware design ODM specialising in industrial LCD and capacitive touch integration, with five 2026 ODM products on i.MX6, Raspberry Pi CM3/CM4 and STM32F407, plus design, certification and manufacturing under one roof.',
+      desc: 'KOGOS is an embedded hardware design ODM specialising in industrial LCD and capacitive touch integration, with five 2026 ODM products on i.MX6, Raspberry Pi CM3/CM4 and STM32F407, seven 2026 development projects, and design, certification and manufacturing under one roof.',
       nav: 'Main menu',
       close: 'Close',
       menu: 'Menu'

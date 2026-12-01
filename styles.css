@@ -641,6 +641,103 @@ button { font: inherit; color: inherit; }
   color: var(--ink-muted);
 }
 
+/* ---------- Projects (2026 development projects) ------------------------- */
+.section-projects {
+  background:
+    radial-gradient(900px 360px at 82% 0%, #eef4fb 0%, #fff 72%);
+  border-top: 1px solid var(--line);
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 40px;
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.project-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: #d3e0ef; }
+.project-media {
+  background: #fafbfd;
+  border-bottom: 1px solid var(--line);
+  padding: 4% 5%;
+  display: flex; align-items: center; justify-content: center;
+}
+.project-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.project-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+.project-body h3 {
+  margin: 6px 0 10px;
+  font-size: 19px;
+  color: var(--navy-800);
+  letter-spacing: -.02em;
+  line-height: 1.32;
+}
+.project-desc { font-size: 13.5px; color: var(--ink-soft); line-height: 1.68; }
+.project-role {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line-strong);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+.project-role strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--brand);
+  margin-bottom: 4px;
+}
+
+.project-card-wide { grid-column: span 2; flex-direction: row; }
+.project-card-wide .project-media {
+  flex: 0 0 50%;
+  border-bottom: 0;
+  border-right: 1px solid var(--line);
+  padding: 4%;
+}
+.project-card-wide .project-body {
+  padding: clamp(22px, 3vw, 32px);
+  justify-content: center;
+}
+.project-card-wide h3 { font-size: clamp(21px, 2.2vw, 26px); }
+
+.project-card-cta {
+  background:
+    linear-gradient(160deg, #12283d 0%, #1b3b5a 100%);
+  border-color: #12283d;
+  justify-content: center;
+}
+.project-card-cta:hover { border-color: #12283d; }
+.project-card-cta .project-body { padding: clamp(24px, 3vw, 30px); justify-content: center; }
+.project-card-cta .product-tag { color: var(--accent-soft); }
+.project-card-cta h3 { color: #fff; font-size: clamp(20px, 2vw, 24px); }
+.project-card-cta .project-desc { color: #cdd9e6; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.project-card-cta .btn-ghost {
+  background: transparent;
+  border-color: rgba(255, 255, 255, .34);
+  color: #fff;
+}
+.project-card-cta .btn-ghost:hover {
+  background: rgba(255, 255, 255, .12);
+  border-color: rgba(255, 255, 255, .6);
+  color: #fff;
+}
+
 /* ---------- Applications ------------------------------------------------- */
 .apps-grid {
   display: grid;
@@ -878,12 +975,16 @@ body.modal-open { overflow: hidden; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero-chip { animation: none; }
-  .btn, .product-card, .cap-card, .app-tile, .modal-panel, .modal-backdrop { transition: none; animation: none; }
+  .btn, .product-card, .project-card, .cap-card, .app-tile, .modal-panel, .modal-backdrop { transition: none; animation: none; }
 }
 
 /* ---------- Responsive --------------------------------------------------- */
 @media (max-width: 1080px) {
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-card-wide { grid-column: span 2; }
+  .nav { gap: 2px; }
+  .nav a { padding: 9px 10px; font-size: 14.5px; }
   .product-card-wide { grid-column: span 2; }
   .cards-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards-3 .cap-card:last-child { grid-column: span 2; }
@@ -934,7 +1035,9 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 720px) {
   .hero-stats { grid-template-columns: 1fr 1fr; gap: 18px 16px; }
   .hero-stats > div:last-child { grid-column: span 2; }
-  .cards-3, .product-grid, .apps-grid { grid-template-columns: 1fr; }
+  .cards-3, .product-grid, .project-grid, .apps-grid { grid-template-columns: 1fr; }
+  .project-card-wide { grid-column: auto; flex-direction: column; }
+  .project-card-wide .project-media { flex: none; border-right: 0; border-bottom: 1px solid var(--line); }
   .cards-3 .cap-card:last-child { grid-column: auto; }
   .product-card-wide { grid-column: auto; flex-direction: column; }
   .product-card-wide .product-media { flex: none; border-right: 0; border-bottom: 1px solid var(--line); }
